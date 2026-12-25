@@ -1,0 +1,12 @@
+# Training and inference dependencies
+torch>=2.1
+transformers>=4.36
+accelerate>=0.25
+# Data processing
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+pyyaml>=6.0
+requests>=2.28
+# Evaluation
+scikit-learn>=1.3
